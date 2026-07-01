@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <Header>
+        <h1>Password Generator</h1>
+    </Header>
+
+    <section>
+        <div id="espacamento">
+            <div class="divs">
+                <input type="checkbox" name="formLow" id="formLow">
+                <label for="formLow">Letras Minúsculas</label>
+            </div>
+            <div class="divs">
+                <input type="checkbox" name="formTall" id="formTall">
+                <label for="formTall">Letras Maiúsculas</label>
+            </div>
+            <div class="divs">
+                <input type="checkbox" name="formNum" id="formNum">
+                <label for="formNum">Números</label>
+            </div>
+            <div class="divs">
+                <input type="checkbox" name="formSim" id="formSim">
+                <label for="formSim">Símbulos (!@#$%&*)</label>
+            </div>
+        </div>
+
+        <div id="buttonAlign">
+            <button id="btn">
+                GERAR 
+            </button>
+        </div>
+            
+        <div id="resultado">
+            <h3>Sua Senha:</h3>
+            <p id="senha">Selecione pelo menos uma opção!</p>
+        </div>
+
+        <div id="buttonAlign">
+            <button id="copiar" style="display: none;">Copiar</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
